@@ -310,6 +310,7 @@ repo. Remote servers use OAuth/API-key (`--transport http`/`sse`); local servers
 | **Octagon** | Octagon AI | [OctagonAI/octagon-mcp-server](https://github.com/OctagonAI/octagon-mcp-server) | `claude mcp add --transport http octagon https://mcp.octagonai.co/mcp` |
 | **Wikipedia** | community | [Rudra-ravi/wikipedia-mcp](https://github.com/Rudra-ravi/wikipedia-mcp) | `claude mcp add wikipedia -- uvx wikipedia-mcp` |
 | **arXiv** | community | [blazickjp/arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server) | `claude mcp add arxiv -- uvx arxiv-mcp-server` |
+| **Health Vietnam** | community | [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) | `claude mcp add --transport http health-vietnam https://healthvietnam.com/mcp` |
 | **Google Maps** | community | [cablate/mcp-google-map](https://github.com/cablate/mcp-google-map) | `claude mcp add google-maps --env GOOGLE_MAPS_API_KEY=… -- npx -y @cablate/mcp-google-map` |
 
 > Remote endpoints for hosted/per-tenant servers (Snowflake, Databricks, Shopify Storefront,
