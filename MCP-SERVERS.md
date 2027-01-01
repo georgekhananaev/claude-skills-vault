@@ -216,6 +216,7 @@ repo. Remote servers use OAuth/API-key (`--transport http`/`sse`); local servers
 | **Snyk** | Snyk | [docs](https://docs.snyk.io) | ships in Snyk CLI — `claude mcp add snyk -- snyk mcp -t stdio` |
 | **JetBrains** | JetBrains | [JetBrains/mcp-jetbrains](https://github.com/JetBrains/mcp-jetbrains) | `claude mcp add jetbrains -- npx -y @jetbrains/mcp-proxy` |
 | **Microsoft Learn** | Microsoft | [MicrosoftDocs/mcp](https://github.com/MicrosoftDocs/mcp) | `claude mcp add --transport http microsoft-learn https://learn.microsoft.com/api/mcp` |
+| **Zipline** | Zipline | [docs](https://zipline.fast/docs/mcp) | `claude mcp add --transport http zipline https://zipline.fast/mcp` |
 
 ### Observability & monitoring
 
